@@ -22,7 +22,7 @@ RUN touch wrapper/src/main.rs && cargo build \
     --release
 
 # Runtime stage: Meilisearch + compiled wrapper binary (used by tests)
-FROM getmeili/meilisearch:v1.59 AS runtime
+FROM getmeili/meilisearch:v1.60 AS runtime
 
 WORKDIR /app
 
